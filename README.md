@@ -1,16 +1,18 @@
-## Hi there 👋
+## Sushanth Rajesh Prabhu
+**AI/ML Engineer · Agentic AI · Streaming ML · LLM Evaluation**
 
-<!--
-**sushpr127/sushpr127** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+MS Information Technology & Management @ UT Dallas (May 2026)
 
-Here are some ideas to get you started:
+### What I'm building
+- 🤖 Multi-agent AI systems with LangGraph
+- ⚡ Real-time streaming ML (Kafka + Flink + Feast)
+- 📊 LLM evaluation frameworks (Ragas + DeepEval + dbt)
+- 🔬 Multimodal document intelligence pipelines
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Stack
+Python · PyTorch · LangGraph · Gemini API · Kafka · Flink · Feast · dbt · Snowflake · FastAPI · Docker · AWS
+
+### Published
+Placify — RL + NLP personalized learning · ICONWIL 2024 · Springer Lecture Notes vol. 1206
+
+📫 sushanthpr127@gmail.com · [linkedin.com/in/sushanthpr](https://linkedin.com/in/sushanthpr) · [portfolio](https://sushanthprabhu.vercel.app)
