@@ -1,5 +1,5 @@
 ## Sushanth Rajesh Prabhu
-**AI/ML Engineer · Agentic AI · Streaming ML · LLM Evaluation**
+**AI Product Engineer · Agentic AI · Streaming ML · LLM Evaluation**
 
 MS Information Technology & Management @ UT Dallas (May 2026)
 
