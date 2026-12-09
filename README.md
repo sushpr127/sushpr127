@@ -36,6 +36,6 @@ I'm especially curious about how models get evaluated and improved after trainin
 Python, FastAPI, SQL, LangGraph, Neo4j, Ragas, DeepEval, Docker, AWS, Flutter
 
 ## One more thing
-I co-wrote a paper on personalized learning with RL and NLP (ICONWIL 2024, Springer). **[Add one line about something outside of work: what you read, tinker with or do for fun.]**
+I co-wrote a paper on personalized learning with RL and NLP (ICONWIL 2024, Springer).Outside of work I'm usually learning something new or tinkering with it until it breaks (and then fixing it, which is the fun part). I get curious about how things work, pick up a new tool or idea most weeks, and half my repos started as "let me just see if this is possible."
 
 [LinkedIn](https://www.linkedin.com/in/sushanthpr/) 
