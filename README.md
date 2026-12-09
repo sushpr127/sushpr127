@@ -6,7 +6,6 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/sushanthpr/">LinkedIn</a> ·
-  <a href="https://sushanthprabhu.vercel.app">Portfolio</a>
 </p>
 
 ---
