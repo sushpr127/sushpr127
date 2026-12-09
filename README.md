@@ -1,40 +1,41 @@
-<h1 align="center">Sushanth Prabhu</h1>
-<p align="center">
-  <b>AI engineer</b> · Agentic systems · Graph RAG · LLM evaluation<br>
-  Bengaluru · M.S. UT Dallas
-</p>
+# Hey, I'm Sushanth 👋
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/sushanthpr/">LinkedIn</a> 
-</p>
+I'm an engineer in Bengaluru who got hooked on one question: **how do you know your AI is actually right?**
 
----
+Most of what I build circles around that. Agents that do real work, knowledge graphs that give them something solid to stand on, and tests that tell me when they're quietly making things up.
 
-I build AI systems that hold up in production: multi-agent workflows, knowledge graphs, and the evaluation layer that catches hallucinations before they ship.
+I did my master's at UT Dallas, and these days I work at a startup called RISE Research, where I get to build a bit of everything.
 
-### Selected work
+## Things I've built
 
-| Project | What it does | Result |
-|---|---|---|
-| [**financial-research-agent**](https://github.com/sushpr127/financial-research-agent) | 6-agent LangGraph app for equity research | 90 s and $0.01 per run; 82% valuation correctness, 100% guardrail pass rate across 10 S&P 500 companies |
-| [**llm-eval-platform**](https://github.com/sushpr127/llm-eval-platform) | Adversarial and hallucination testing with CI release gates | Found an 8% safety gap across 5 attack categories; GitHub Actions blocks releases above 20% hallucination |
-| [**clinical-doc-intelligence**](https://github.com/sushpr127/REPO-NAME) | Multimodal retrieval over clinical documents | Faithfulness 74% → 84%; hallucinations cut to 0% with cross-encoder reranking |
+**A research agent that costs one cent.**
+Six LangGraph agents that write an equity research report in about 90 seconds for $0.01. I tested it on 10 S&P 500 companies and checked the valuations against reality (82% were right). → [financial-research-agent](https://github.com/sushpr127/financial-research-agent)
 
-### Currently
-**Founder's Office Associate, RISE Research** (Jul 2026 – present)
-- Led a team building **AWS sandbox environments** that run engineering evaluation tasks (CAD, MATLAB, TIA Portal, Revit) and auto-verify prompts and rubrics: **−40% manual validation time**
-- Built the **Flutter frontend and backend APIs** for the portal's migration from Airtable to SQL, serving **1,000+ users**
-- Automated the **HubSpot sales pipeline** with Make and custom webhooks, pulling 5 data sources into one flow: **10+ hours/week saved for 15 reps**
-- Shipped internal tools (leave, sales tracking, missed-email monitoring) and automated CV and video screening for **5,000+ candidates**: **15+ hours/week saved across 35 employees**
+**A tester that tries to break LLMs.**
+It throws adversarial prompts at a model and measures hallucinations. It found an 8% safety gap across 5 attack types, and it blocks a release if hallucinations go above 20%. → [llm-eval-platform](https://github.com/sushpr127/llm-eval-platform)
 
-### Previously
-- **Graph RAG on a Neo4j knowledge graph** (5.2K entities, 86K relationships): +32% answer relevance, −45% retrieval latency
-- **Entity resolution with GLiNER:** deduplicated 63K+ entities, 89% fewer duplicates
-- **Agentic market-intelligence platform** across 100+ businesses: 85% less manual research
-- **Optical network ML** on 3M time-series records: 95% accuracy, 75% recall
+**Search over clinical documents that doesn't make things up.**
+Adding a reranking step took faithfulness from 74% to 84% and got hallucinations down to zero on my test set. → [clinical-doc-intelligence](https://github.com/sushpr127/REPO-NAME)
 
-### Stack
-`Python` `FastAPI` `SQL` `LangGraph` `Neo4j` `Ragas` `DeepEval` `LangSmith` `Flutter` `HubSpot` `Make` `Docker` `AWS` `GitHub Actions`
+## What I'm doing right now
 
-### Writing
-Placify: RL and NLP for personalized learning. ICONWIL 2024, Springer LNNS vol. 1206.
+At RISE I'm a bit of a Swiss Army knife. Lately that's meant:
+- building AWS sandboxes where AI models attempt real engineering tasks (CAD, MATLAB, Revit) and get graded automatically
+- moving the company's portal from Airtable to SQL, with a Flutter app on top for 1,000+ users
+- wiring up our sales pipeline in HubSpot so reps spend time on calls instead of data entry
+- building small internal tools that quietly save people hours every week
+
+I'm especially curious about how models get evaluated and improved after training, and what it takes to build good tests for hard, real-world tasks.
+
+## Earlier stuff I'm proud of
+- Cleaned up 63K+ messy records with entity resolution and built a Neo4j graph of 86K relationships, then put a RAG system on top of it
+- Built an agent platform that cut market research time by 85% for 100+ businesses
+- Predicted network failures from 3 million sensor records during an internship at Tejas Networks
+
+## What I use
+Python, FastAPI, SQL, LangGraph, Neo4j, Ragas, DeepEval, Docker, AWS, Flutter
+
+## One more thing
+I co-wrote a paper on personalized learning with RL and NLP (ICONWIL 2024, Springer). **[Add one line about something outside of work: what you read, tinker with or do for fun.]**
+
+[LinkedIn](https://www.linkedin.com/in/sushanthpr/) 
