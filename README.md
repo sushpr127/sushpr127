@@ -1,11 +1,11 @@
 <h1 align="center">Sushanth Prabhu</h1>
 <p align="center">
-  <b>AI engineer</b> · agentic systems · Graph RAG · LLM evaluation<br>
+  <b>AI engineer</b> · Agentic systems · Graph RAG · LLM evaluation<br>
   Bengaluru · M.S. UT Dallas
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/sushanthpr/">LinkedIn</a> ·
+  <a href="https://www.linkedin.com/in/sushanthpr/">LinkedIn</a> 
 </p>
 
 ---
